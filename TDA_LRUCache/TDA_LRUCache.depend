@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1729806238 source:c:\users\fafuh\documents\tda_lrucache\lrucache_source.c
+	"LRUCache_header.h"
+
+1729806238 c:\users\fafuh\documents\tda_lrucache\lrucache_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1729806238 source:c:\users\fafuh\documents\tda_lrucache\main.c
+	"LRUCache_header.h"
+

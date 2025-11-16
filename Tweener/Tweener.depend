@@ -1,0 +1,64 @@
+# depslib dependency file v1.0
+1729961668 source:c:\users\fafuh\desktop\tweener\main.c
+	"Tweener_header.h"
+	"../TDA_LRUCache/LRUCache_header.h"
+
+1729909844 c:\users\fafuh\desktop\tweener\tweener_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1729912762 source:c:\users\fafuh\desktop\tweener\tweener_source.c
+	"Tweener_header.h"
+	<time.h>
+
+1729973587 source:c:\users\fafuh\desktop\tda_lrucache\lrucache_source.c
+	"LRUCache_header.h"
+
+1729909761 c:\users\fafuh\desktop\tda_lrucache\lrucache_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1729998356 source:c:\users\fafuh\documents\codeblocks_codigos\tp\tda_lrucache\lrucache_source.c
+	"LRUCache_header.h"
+
+1729909761 c:\users\fafuh\documents\codeblocks_codigos\tp\tda_lrucache\lrucache_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1729999112 source:c:\users\fafuh\documents\codeblocks_codigos\tp\tweener\main.c
+	"Tweener_header.h"
+
+1729996305 c:\users\fafuh\documents\codeblocks_codigos\tp\tweener\tweener_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"../TDA_LRUCache/LRUCache_header.h"
+
+1729996321 source:c:\users\fafuh\documents\codeblocks_codigos\tp\tweener\tweener_source.c
+	"Tweener_header.h"
+
+1730594770 source:c:\users\fafuh\documents\codeblocks_codigos\tp-aed(3640)-com01-1900\tweener\tweener_source.c
+	"Tweener_header.h"
+
+1730594770 c:\users\fafuh\documents\codeblocks_codigos\tp-aed(3640)-com01-1900\tweener\tweener_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"../TDA_LRUCache/LRUCache_header.h"
+
+1730594005 c:\users\fafuh\documents\codeblocks_codigos\tp-aed(3640)-com01-1900\tda_lrucache\lrucache_header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1730594751 source:c:\users\fafuh\documents\codeblocks_codigos\tp-aed(3640)-com01-1900\tda_lrucache\lrucache_source.c
+	"LRUCache_header.h"
+
+1730595699 source:c:\users\fafuh\documents\codeblocks_codigos\tp-aed(3640)-com01-1900\tweener\main.c
+	"Tweener_header.h"
+
